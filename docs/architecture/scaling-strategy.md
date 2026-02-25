@@ -122,3 +122,10 @@ The scaling strategy is designed around:
 - balancing cost with throughput
 
 Scaling is successful when the system remains stable under load, not just fast in a benchmark.
+
+
+Anti-Pattern
+Scaling blindly without protecting downstream systems.
+
+Interview Framing
+“I scale based on sustainable downstream capacity, not just backlog.”
