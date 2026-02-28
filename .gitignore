@@ -1,0 +1,18 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/src/HybridEda/Api.Order/bin/Debug/net8.0
+/src/HybridEda/Api.Order/obj
+/src/HybridEda/Api.Order/Api.Order.csproj.user
+/src/HybridEda/Api.Order/Api.Order.http
+/src/HybridEda/Bridge.SbToKafka/bin/Debug/net8.0
+/src/HybridEda/Bridge.SbToKafka/obj
+/src/HybridEda/Consumer.Analytics/bin/Debug/net8.0
+/src/HybridEda/Consumer.Analytics/obj
+/src/HybridEda/Contracts/bin/Debug/net8.0
+/src/HybridEda/Contracts/obj
+/src/HybridEda/SharedKernel/bin/Debug/net8.0
+/src/HybridEda/SharedKernel/obj
+/src/HybridEda/Worker.Payment/bin/Debug/net8.0
+/src/HybridEda/Worker.Payment/obj
