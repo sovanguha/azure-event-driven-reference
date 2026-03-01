@@ -19,7 +19,7 @@ Pub/Sub enables:
 Let’s look at an example of a photo studio application, which enriches a photo with different filters 
 and sends a notification to the user.
 
-![Publisher Subscriber Pattern](./diagrams/pub-sub-pattern.png)
+![Publisher Subscriber Pattern](../diagrams/pub-sub-pattern.png)
 
 ## Overview
 

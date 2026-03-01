@@ -17,6 +17,3 @@ Cost:
 Example
 Inventory decrement → strong consistency
 Analytics dashboard → eventual consistency
-
-Interview Framing
-“I prefer eventual consistency unless business invariants require strong consistency.”

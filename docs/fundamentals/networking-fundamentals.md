@@ -433,3 +433,6 @@ Internet Layer:
 Network Access:
 - NIC
 - Physical infra (abstracted by Azure)
+
+
+![networking fundamental](../diagrams/network-protocol-summary.png)

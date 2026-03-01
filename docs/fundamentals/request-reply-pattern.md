@@ -26,3 +26,5 @@ The response holds a location reference pointing to an endpoint that the client 
 
 The API offloads processing to another component, such as a message queue.
 
+![Request Reply Pattern](../diagrams/request-reply-architecture.png)
+

@@ -27,3 +27,7 @@ Stream API:
 	Allows Transforming streams of data from Input topics to output topics
 Connect API:
 	Allows implementing connectors that continually pull from some source data system into kafka or push from kafka into some sink data system.
+
+
+
+![Kafka Architecture](../diagrams/kafka-Architecture.png)
